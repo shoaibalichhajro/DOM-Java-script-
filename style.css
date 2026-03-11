@@ -1,0 +1,18 @@
+div{
+    color: red;
+    font-size: 20px;
+}
+
+.heading{
+    color: blue;
+}
+
+p{
+    color: green;
+    font-size: 18px;
+}
+
+#mybtn{
+    background-color: yellow;
+    padding: 20px;
+}
